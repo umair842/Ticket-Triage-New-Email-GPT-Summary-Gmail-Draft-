@@ -1,6 +1,11 @@
 # Support Email Summarizer (Gmail → GPT-4o-mini)
 
 This project monitors Gmail for new customer support emails, then uses GPT-4o-mini to summarize the issue, assign a priority level, and generate a draft reply or triage note for internal handling. The workflow ensures faster response times and organized ticket management.
+![Pic 9](.Pic9.png)
+![Pic 10](.Pic10.png)
+![Pic 11](.Pic11.png)
+![Pic 12](.Pic12.png)
+![Pic 13](.Pic13.png)
 
 ## 🔧 Project Scope
 - Detect new incoming support/customer service emails in Gmail.
